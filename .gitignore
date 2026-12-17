@@ -1,0 +1,9 @@
+node_modules
+.build
+*.blend1
+*.blend
+.env*
+.DS_Store
+source/
+__pycache__/
+.venv/
